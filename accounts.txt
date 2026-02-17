@@ -1,0 +1,3 @@
+CurrentAccount,2,Ravi,424.0,1234
+SavingsAccount,3,Praveen,3000.0,1234
+SavingsAccount,1,Ram,3276.0,1234
